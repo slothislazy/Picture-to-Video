@@ -1,0 +1,6 @@
+__pycache__/
+token.pickle
+*.mp4
+.env
+_tmp/
+_src/
